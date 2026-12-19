@@ -1,0 +1,6 @@
+Sistem: Linux 6.18.64 (x86_64)
+CPU logis: 5
+Python: 3.12.14
+OpenSSL CLI: OpenSSL 3.5.7 9 Jun 2026 (Library: OpenSSL 3.5.7 9 Jun 2026)
+cryptography: 50.0.0 (OpenSSL 4.0.1 9 Jun 2026)
+PBKDF2-HMAC-SHA256: 600000 iterasi

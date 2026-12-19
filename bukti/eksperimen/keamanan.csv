@@ -1,0 +1,25 @@
+file,mode,skenario,status,file_output_dibuat,hash_sesuai
+contoh-besar.docx,CBC,passphrase_salah,Ditolak (OpenSSL 1),True,
+contoh-besar.docx,CBC,ciphertext_diubah,Berhasil,True,False
+contoh-besar.docx,GCM,passphrase_salah,Ditolak (tag tidak valid),False,
+contoh-besar.docx,GCM,ciphertext_diubah,Ditolak (tag tidak valid),False,
+contoh-besar.pdf,CBC,passphrase_salah,Ditolak (OpenSSL 1),True,
+contoh-besar.pdf,CBC,ciphertext_diubah,Berhasil,True,False
+contoh-besar.pdf,GCM,passphrase_salah,Ditolak (tag tidak valid),False,
+contoh-besar.pdf,GCM,ciphertext_diubah,Ditolak (tag tidak valid),False,
+contoh-besar.txt,CBC,passphrase_salah,Ditolak (OpenSSL 1),True,
+contoh-besar.txt,CBC,ciphertext_diubah,Berhasil,True,False
+contoh-besar.txt,GCM,passphrase_salah,Ditolak (tag tidak valid),False,
+contoh-besar.txt,GCM,ciphertext_diubah,Ditolak (tag tidak valid),False,
+contoh-kecil.docx,CBC,passphrase_salah,Ditolak (OpenSSL 1),True,
+contoh-kecil.docx,CBC,ciphertext_diubah,Berhasil,True,False
+contoh-kecil.docx,GCM,passphrase_salah,Ditolak (tag tidak valid),False,
+contoh-kecil.docx,GCM,ciphertext_diubah,Ditolak (tag tidak valid),False,
+contoh-kecil.pdf,CBC,passphrase_salah,Ditolak (OpenSSL 1),True,
+contoh-kecil.pdf,CBC,ciphertext_diubah,Berhasil,True,False
+contoh-kecil.pdf,GCM,passphrase_salah,Ditolak (tag tidak valid),False,
+contoh-kecil.pdf,GCM,ciphertext_diubah,Ditolak (tag tidak valid),False,
+contoh-kecil.txt,CBC,passphrase_salah,Ditolak (OpenSSL 1),True,
+contoh-kecil.txt,CBC,ciphertext_diubah,Berhasil,True,False
+contoh-kecil.txt,GCM,passphrase_salah,Ditolak (tag tidak valid),False,
+contoh-kecil.txt,GCM,ciphertext_diubah,Ditolak (tag tidak valid),False,

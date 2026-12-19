@@ -1,0 +1,2 @@
+Data sintetis untuk replikasi AES-256-CBC.
+Tim Imoetz | contoh nilai: 85, 90, 92.
